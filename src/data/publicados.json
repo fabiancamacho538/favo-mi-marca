@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p1",
+    "fecha": "2026-12-28",
+    "tipo": "Carrusel",
+    "titulo": "5 cupos · Caso Javier",
+    "link": "",
+    "notas": "Publicado en @fabianncm"
+  },
+  {
+    "id": "p2",
+    "fecha": "2026-12-30",
+    "tipo": "Carrusel",
+    "titulo": "Caso Mateo: 10-15 ventas (estilo noticia)",
+    "link": "",
+    "notas": "Publicado en @fabianncm"
+  },
+  {
+    "id": "p3",
+    "fecha": "2026-12-30",
+    "tipo": "Carrusel",
+    "titulo": "5 errores que no tenés que cometer",
+    "link": "",
+    "notas": "Publicado en @fabianncm"
+  },
+  {
+    "id": "p4",
+    "fecha": "2026-12-30",
+    "tipo": "Carrusel",
+    "titulo": "FAVO News: Dejá de pautar videos hasta leer esto",
+    "link": "",
+    "notas": "Publicado en @fabianncm"
+  }
+]

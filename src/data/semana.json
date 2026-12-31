@@ -1,0 +1,383 @@
+[
+  {
+    "dia": "Lunes",
+    "enfoque": "Venta",
+    "secuencias": [
+      {
+        "titulo": "Le pregunté a un cliente por sus ventas",
+        "tipo": "CONEXIÓN",
+        "estructura": "Detrás de escena → lección",
+        "historias": [
+          {
+            "visual": "Foto tuya editando en la compu, bien oscurecida",
+            "texto": "Hoy arranqué la semana con un mensaje que me hizo el día…",
+            "sticker": "—"
+          },
+          {
+            "visual": "Video de 10 s tuyo a cámara",
+            "texto": "Le había preguntado a un cliente cómo le venían los videos",
+            "sticker": "—"
+          },
+          {
+            "visual": "Captura del chat de Mateo, tapando todo menos la respuesta",
+            "texto": "«X ahora como unas 10/15 ventass» 🥹",
+            "sticker": "Emoji deslizable 🔥"
+          }
+        ],
+        "id": "lunes-1"
+      },
+      {
+        "titulo": "Caso Mateo: qué le cambiamos",
+        "tipo": "VENTA",
+        "estructura": "Caso real → método",
+        "historias": [
+          {
+            "visual": "Fondo negro, texto grande",
+            "texto": "¿Qué cambió para que un local de iPhone pase a vender con sus videos?",
+            "sticker": "—"
+          },
+          {
+            "visual": "Video tuyo de 10 a 15 s",
+            "texto": "No subió más «equipo + precio». Cada video con gancho, guion y edición pensada para vender",
+            "sticker": "—"
+          },
+          {
+            "visual": "Texto sobre foto del local (con permiso) o de tu escritorio",
+            "texto": "Él solo graba con el celu. El resto lo hacemos nosotros",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo verde FAVO",
+            "texto": "¿Querés que lo hagamos con tu local?",
+            "sticker": "Encuesta: SÍ / CONTAME MÁS"
+          },
+          {
+            "visual": "Fondo negro",
+            "texto": "Escribime VENDER y te cuento cómo sería con el tuyo",
+            "sticker": "Sticker de mensaje / enlace a DM"
+          }
+        ],
+        "id": "lunes-2"
+      }
+    ],
+    "id": "lunes"
+  },
+  {
+    "dia": "Martes",
+    "enfoque": "Venta",
+    "secuencias": [
+      {
+        "titulo": "Así arranco el día",
+        "tipo": "MARCA PERSONAL",
+        "estructura": "Detrás de escena → lección",
+        "historias": [
+          {
+            "visual": "Video de tu mañana: mate, compu, primeras ediciones",
+            "texto": "Así arranca un día editando para locales de iPhone ☕",
+            "sticker": "—"
+          },
+          {
+            "visual": "Pantalla de CapCut con una edición en proceso (tapando datos del cliente)",
+            "texto": "Hoy estoy con los videos de [cantidad] locales",
+            "sticker": "Encuesta: ¿Querés ver el antes y después? SÍ / NO"
+          }
+        ],
+        "id": "martes-1"
+      },
+      {
+        "titulo": "¿Ponerle más plata a la publicidad?",
+        "tipo": "VENTA",
+        "estructura": "Creencia → ruptura",
+        "historias": [
+          {
+            "visual": "Texto grande, fondo blanco",
+            "texto": "«Si el video no anda, ponele más plata a la publicidad»",
+            "sticker": "Encuesta: ¿VERDAD o MENTIRA?"
+          },
+          {
+            "visual": "Video tuyo de 10 a 15 s",
+            "texto": "Mentira. La publicidad no arregla un video malo. Lo multiplica",
+            "sticker": "—"
+          },
+          {
+            "visual": "Texto sobre fondo negro",
+            "texto": "Le pagás a Meta para que más gente lo saltee 💸",
+            "sticker": "—"
+          },
+          {
+            "visual": "Captura del chat de Javier, con los datos tapados",
+            "texto": "Este activó un video bien hecho un jueves. El domingo: 3 iPhones vendidos",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo verde",
+            "texto": "¿Tu local pauta videos? Respondé esta historia y te digo si estás tirando plata",
+            "sticker": "Caja de preguntas"
+          }
+        ],
+        "id": "martes-2"
+      }
+    ],
+    "id": "martes"
+  },
+  {
+    "dia": "Miércoles",
+    "enfoque": "Conexión",
+    "secuencias": [
+      {
+        "titulo": "Pregunta del día",
+        "tipo": "CONEXIÓN",
+        "estructura": "Pregunta → diagnóstico",
+        "historias": [
+          {
+            "visual": "Foto tuya, oscurecida",
+            "texto": "Pregunta para dueños de locales de iPhone 👇",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo negro",
+            "texto": "¿Cuántos videos subiste este mes?",
+            "sticker": "Encuesta: 0 / 1 a 5 / MÁS DE 5"
+          },
+          {
+            "visual": "Fondo blanco",
+            "texto": "¿Y cuántos te trajeron una venta?",
+            "sticker": "Encuesta: NINGUNO / ALGUNO / NO SÉ"
+          },
+          {
+            "visual": "Video tuyo de 10 s",
+            "texto": "Si respondiste «no sé», ese es el primer problema. Mañana te cuento por qué",
+            "sticker": "—"
+          }
+        ],
+        "id": "miercoles-1"
+      },
+      {
+        "titulo": "Antes y después de una edición",
+        "tipo": "VALOR",
+        "estructura": "Antes → después → cómo",
+        "historias": [
+          {
+            "visual": "Clip crudo de un cliente (con permiso), sin editar",
+            "texto": "ANTES: así me llegó el video",
+            "sticker": "—"
+          },
+          {
+            "visual": "El mismo clip editado",
+            "texto": "DESPUÉS: así salió",
+            "sticker": "Emoji deslizable 😮"
+          },
+          {
+            "visual": "Video tuyo explicando de 10 a 15 s",
+            "texto": "Lo que cambié: corté el «hola, ¿cómo están?», puse el gancho al principio y el precio a la vista",
+            "sticker": "—"
+          }
+        ],
+        "id": "miercoles-2"
+      }
+    ],
+    "id": "miercoles"
+  },
+  {
+    "dia": "Jueves",
+    "enfoque": "Valor",
+    "secuencias": [
+      {
+        "titulo": "Por qué tus videos no venden",
+        "tipo": "VALOR",
+        "estructura": "Error → corrección",
+        "historias": [
+          {
+            "visual": "Captura de un video genérico de catálogo (que no sea de un local real)",
+            "texto": "Este es el video que suben casi todos los locales",
+            "sticker": "—"
+          },
+          {
+            "visual": "Video tuyo de 10 a 15 s",
+            "texto": "¿El problema? Informa, pero no vende. Nadie se frena a mirarlo",
+            "sticker": "—"
+          },
+          {
+            "visual": "Texto sobre fondo verde",
+            "texto": "Cómo se arregla: 1. gancho en el primer segundo · 2. una razón para comprarte a vos · 3. decir qué hacer al final",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo negro",
+            "texto": "¿Querés que revise los tuyos?",
+            "sticker": "Encuesta: SÍ / MÁS TARDE"
+          }
+        ],
+        "id": "jueves-1"
+      },
+      {
+        "titulo": "Un video por día te está matando",
+        "tipo": "VALOR",
+        "estructura": "Problema → solución",
+        "historias": [
+          {
+            "visual": "Video de un calendario con días tachados",
+            "texto": "¿Grabás un video por día para tu local?",
+            "sticker": "Encuesta: SÍ / NO / NO GRABO NADA"
+          },
+          {
+            "visual": "Video tuyo de 10 a 15 s",
+            "texto": "Error. En una sola jornada podés grabar el contenido de 15 días, con los guiones listos",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo negro",
+            "texto": "Mañana te muestro cómo lo hacemos con nuestros clientes 👀",
+            "sticker": "—"
+          }
+        ],
+        "id": "jueves-2"
+      }
+    ],
+    "id": "jueves"
+  },
+  {
+    "dia": "Viernes",
+    "enfoque": "Venta",
+    "secuencias": [
+      {
+        "titulo": "Cómo trabajamos (detrás de escena)",
+        "tipo": "VALOR",
+        "estructura": "Detrás de escena → lección",
+        "historias": [
+          {
+            "visual": "Pantalla con un guion escrito (tapando datos del cliente)",
+            "texto": "Paso 1: te escribimos el guion palabra por palabra",
+            "sticker": "—"
+          },
+          {
+            "visual": "Video de alguien grabando con el celu en un local (con permiso)",
+            "texto": "Paso 2: lo grabás vos con el celu",
+            "sticker": "—"
+          },
+          {
+            "visual": "CapCut con la edición en proceso",
+            "texto": "Paso 3: lo editamos y te queda listo para subir y pautar",
+            "sticker": "—"
+          }
+        ],
+        "id": "viernes-1"
+      },
+      {
+        "titulo": "Cupos para enero",
+        "tipo": "VENTA",
+        "estructura": "Problema → solución",
+        "historias": [
+          {
+            "visual": "Foto tuya, oscurecida",
+            "texto": "Este mes tomo [cantidad] locales nuevos",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo verde",
+            "texto": "Para dedicarle tiempo de verdad a cada uno",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo negro",
+            "texto": "¿Querés uno de los cupos?",
+            "sticker": "Encuesta: SÍ / QUIERO INFO"
+          },
+          {
+            "visual": "Fondo blanco",
+            "texto": "Escribime CUPO y te cuento",
+            "sticker": "Sticker de mensaje"
+          }
+        ],
+        "id": "viernes-2"
+      }
+    ],
+    "id": "viernes"
+  },
+  {
+    "dia": "Sábado",
+    "enfoque": "Marca personal",
+    "secuencias": [
+      {
+        "titulo": "Algo personal",
+        "tipo": "MARCA PERSONAL",
+        "estructura": "Detrás de escena → lección",
+        "historias": [
+          {
+            "visual": "Video de tu sábado (paseo, mate, tu perra, lo que quieras mostrar)",
+            "texto": "Sábado de [lo que estés haciendo] 🌤️",
+            "sticker": "—"
+          },
+          {
+            "visual": "Foto tuya",
+            "texto": "Algo que aprendí este año trabajando con locales: [tu aprendizaje real]",
+            "sticker": "Emoji deslizable ❤️"
+          }
+        ],
+        "id": "sabado-1"
+      },
+      {
+        "titulo": "Pregunta abierta",
+        "tipo": "CONEXIÓN",
+        "estructura": "Pregunta → diagnóstico",
+        "historias": [
+          {
+            "visual": "Fondo negro",
+            "texto": "¿Qué es lo que más te cuesta del contenido de tu local?",
+            "sticker": "Caja de preguntas"
+          },
+          {
+            "visual": "Fondo verde",
+            "texto": "Respondo las mejores el lunes 👇",
+            "sticker": "—"
+          }
+        ],
+        "id": "sabado-2"
+      }
+    ],
+    "id": "sabado"
+  },
+  {
+    "dia": "Domingo",
+    "enfoque": "Marca personal",
+    "secuencias": [
+      {
+        "titulo": "Resumen de la semana",
+        "tipo": "MARCA PERSONAL",
+        "estructura": "Antes → después → cómo",
+        "historias": [
+          {
+            "visual": "Collage o video rápido de las ediciones de la semana (con permiso)",
+            "texto": "Esta semana editamos [cantidad] videos para [cantidad] locales",
+            "sticker": "—"
+          },
+          {
+            "visual": "Foto tuya, oscurecida",
+            "texto": "Lo que más me gustó: [el momento real de la semana]",
+            "sticker": "—"
+          }
+        ],
+        "id": "domingo-1"
+      },
+      {
+        "titulo": "Adelanto del lunes",
+        "tipo": "CONEXIÓN",
+        "estructura": "Problema → solución",
+        "historias": [
+          {
+            "visual": "Fondo negro",
+            "texto": "Mañana respondo sus preguntas sobre contenido 👀",
+            "sticker": "—"
+          },
+          {
+            "visual": "Fondo blanco",
+            "texto": "Si todavía no mandaste la tuya, este es el momento",
+            "sticker": "Caja de preguntas"
+          }
+        ],
+        "id": "domingo-2"
+      }
+    ],
+    "id": "domingo"
+  }
+]
