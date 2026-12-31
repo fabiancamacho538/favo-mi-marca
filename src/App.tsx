@@ -4,7 +4,7 @@ import Semana from './views/Semana'
 import Guiones from './views/Guiones'
 import Publicados from './views/Publicados'
 import Ideas from './views/Ideas'
-import { Aviso, Iconos } from './ui'
+import { Aviso, I } from './ui'
 
 const TABS = [
   { id: 'hoy', label: 'Hoy' },
@@ -15,10 +15,7 @@ const TABS = [
 ] as const
 type Tab = (typeof TABS)[number]['id']
 
-const desdeHash = (): Tab => {
-  const h = location.hash.slice(1)
-  return (TABS.find((t) => t.id === h)?.id ?? 'hoy') as Tab
-}
+const desdeHash = (): Tab => (TABS.find((t) => t.id === location.hash.slice(1))?.id ?? 'hoy') as Tab
 
 export default function App() {
   const [tab, setTab] = useState<Tab>(desdeHash)
@@ -49,9 +46,9 @@ export default function App() {
       <nav className="tabs" aria-label="Secciones">
         <div className="tabs-in">
           {TABS.map((t) => (
-            <button key={t.id} className={tab === t.id ? 'on' : ''} aria-current={tab === t.id ? 'page' : undefined} onClick={() => irA(t.id)}>
-              {Iconos[t.id]}
-              {t.label}
+            <button key={t.id} className={tab === t.id ? 'on' : ''} aria-current={tab === t.id ? 'page' : undefined} aria-label={t.label} onClick={() => irA(t.id)}>
+              {I[t.id]}
+              <span>{t.label}</span>
             </button>
           ))}
         </div>
